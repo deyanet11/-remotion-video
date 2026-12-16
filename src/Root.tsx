@@ -2,6 +2,7 @@ import { Composition, Folder } from "remotion";
 import { HelloWorld } from "./HelloWorld";
 import { Logo } from "./HelloWorld/Logo";
 import { Title } from "./HelloWorld/Title";
+import { TestVideo } from "./TestVideo/TestVideo";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -50,7 +51,15 @@ export const RemotionRoot: React.FC = () => {
           titleColor: "#000000",
         }}
       />
-
+      <Composition
+        // 5-second vertical test video: npx remotion render TestVideo out/test-video.mp4
+        id="TestVideo"
+        component={TestVideo}
+        durationInFrames={150}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
     </>
   );
 };
