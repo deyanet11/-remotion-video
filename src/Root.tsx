@@ -2,6 +2,7 @@ import { Composition, Folder } from "remotion";
 import { HelloWorld } from "./HelloWorld";
 import { Logo } from "./HelloWorld/Logo";
 import { Title } from "./HelloWorld/Title";
+import { ZippyEpisode } from "./zippy/Episode";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -51,6 +52,14 @@ export const RemotionRoot: React.FC = () => {
         }}
       />
 
+      <Composition
+        id="ZippyToons-LastPizzaSlice"
+        component={ZippyEpisode}
+        durationInFrames={450}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
     </>
   );
 };

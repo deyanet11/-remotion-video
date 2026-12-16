@@ -8,3 +8,9 @@ import { Config } from "@remotion/cli/config";
 Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
+
+// Use the pre-installed headless Chromium shell (no browser download needed)
+// and a software WebGL backend so Three.js renders in a GPU-less container.
+Config.setBrowserExecutable("/opt/pw-browsers/chromium_headless_shell");
+Config.setChromiumOpenGlRenderer("angle");
+Config.setConcurrency(4);
